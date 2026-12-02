@@ -4,21 +4,26 @@ class Nishant:
     """Forward deployed AI engineer who turns business problems into products people can use."""
 
     def __init__(self):
-        self.role = "Forward Deployed AI Engineer Intern @ ORIX"
+        self.role = "Forward Deployed AI Engineer"
         self.study = "MS Computer Science @ Indiana University Bloomington ('27)"
-        self.past_life = ["Software Engineer @ Nomura", "SDE Intern @ TCS"]
+        self.past_life = [
+            "Forward Deployed AI Engineer Intern @ ORIX",
+            "Software Engineer @ Nomura",
+            "SDE Intern @ TCS",
+        ]
         self.builds = [
             "enterprise AI products",
             "LLM gateways",
             "evaluation platforms",
             "RAG and analytics agents",
+            "SDK auto-repair tools",
         ]
         self.daily = ["Python", "Java", "C++", "TypeScript"]
         self.based_in = "Bloomington, Indiana"
 
     def currently(self):
         return [
-            "building AI products with business teams at ORIX",
+            "building SelfHealAPI, which auto-repairs code broken by SDK upgrades",
             "shipping Relay, a cost-optimizing LLM gateway",
             "growing Argus, an LLM evaluation and observability platform",
             "open to SWE, AI, and forward deployed engineering opportunities",

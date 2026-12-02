@@ -175,19 +175,28 @@ MAX_CHARS = int((INNER - 16) / CW11)
 Y_ID, Y_NAME, Y_BAR, Y_TAG, Y_CHIPS = 30, 62, 72, 96, 110
 
 CARDS = [
+    dict(slug="selfheal", emoji="\U0001fa79", name="SelfHealAPI", date="Nov 2026",
+         tagline="SDK Upgrade Auto-Repair",
+         chips=["TypeScript", "Node.js", "TS Compiler API", "Gemini", "Ollama"],
+         bullets=[
+             "Auto-repairs code broken by SDK upgrades — diffs the published type declarations of **8,486 exported APIs** to flag breaking changes across **48 major releases** of Stripe, OpenAI, Anthropic & Slack SDKs.",
+             "Deterministic rules (**zero wrong fixes**) plus a Gemini step gated by typecheck, tests & build repaired **79% of 108** synthetic apps verified by hidden oracle tests.",
+             "Detected **50/50** planted breaking changes and **965/965** affected call sites.",
+         ], footer="view repo →"),
     dict(slug="relay", emoji="⚡", name="Relay", date="Jul 2026",
          tagline="LLM Cost Gateway",
          chips=["Python", "FastAPI", "Redis Stack", "PostgreSQL", "Prometheus", "Grafana", "Docker"],
          bullets=[
-             "OpenAI-compatible gateway with local-embedding semantic caching (**95% hit rate**, 2.5% false hits) and complexity-based routing — **91%** less simulated API spend over 67k requests.",
-             "Lua token buckets, per-team budgets & circuit-breaker failover held **zero dropped requests** through outage drills at **3.6 ms** p50 overhead.",
+             "OpenAI-compatible gateway with local-embedding semantic caching (**95% hit rate**, 2.5% false hits on held-out traps) and complexity-based routing — **91%** less simulated API spend over 67k requests.",
+             "Lua token buckets, per-team budgets & circuit-breaker failover held **zero dropped requests** through outage drills — **12.8k requests** served through a 3-min provider outage with zero client-visible errors at **3.6 ms** p50 overhead.",
          ], footer="live demo + repo →"),
     dict(slug="argus", emoji="\U0001f52d", name="Argus", date="May 2026",
          tagline="LLM Evaluation Platform",
-         chips=["Python", "FastAPI", "PostgreSQL", "Streamlit", "GitHub Actions", "HDBSCAN"],
+         chips=["Python", "FastAPI", "Claude API", "PostgreSQL", "pgvector", "Streamlit", "Docker", "GitHub Actions", "HDBSCAN"],
          bullets=[
-             "End-to-end tracing for multi-step LLM chains; auto-mines prod traces into eval sets via HDBSCAN + LLM labeling — **143 cases at 92% precision**.",
+             "End-to-end tracing across **1.6k+** multi-step LLM pipeline runs; auto-mines prod traces into eval sets via HDBSCAN + LLM labeling — **143 cases at 92% precision**.",
              "80-case adversarial benchmark, six-flag safety judge & paired McNemar CI gate flagged **every injected regression** pre-merge; root-cause analyzer at **81%** accuracy.",
+             "Validated a prompt rewrite that lifted the gated pass rate from **28.7% to 46.3%** (p = 0.008).",
          ], footer="live demo + repo →"),
     dict(slug="cue", emoji="\U0001f9e0", name="Cue", date="Feb 2026",
          tagline="AI Workspace Agent",
@@ -220,7 +229,7 @@ CARDS = [
 ]
 
 # Cards sharing a row get a matched height.
-ROWS = [("relay", "argus"), ("cue", "divdash"), ("disha", "aid")]
+ROWS = [("selfheal", "relay"), ("argus", "cue"), ("divdash", "disha"), ("aid",)]
 
 
 def layout_chips(chips):
@@ -316,37 +325,65 @@ EMAX = int((EW - EPAD - EGUT - EPAD) / ECW)
 
 EXPERIENCE = [
     dict(slug="orix", company="ORIX", role="Forward Deployed AI Engineer Intern",
-         period="May 2026 — Present", live=True,
+         period="May 2026 — Aug 2026", live=False,
          body="Partnered with operations, lending, and portfolio teams to take AI products from "
               "requirements to delivery. Built an Azure document platform feeding an "
               "**85,000+ document** knowledge base, a grounded RAG agent, and Databricks Genie "
-              "analytics that reduced query authoring from **10 min to under 20 sec**, while "
-              "hardening refresh, indexing, access, and deployment workflows."),
+              "analytics over 1M+ rows that reduced query authoring from **10 min to under 20 sec**, "
+              "while hardening refresh, indexing, access, and deployment workflows. Logic Apps and "
+              "Document Intelligence agents saved **300+ analyst hours** on 1,850+ loan notices and "
+              "cut T12 reconciliation of 30-50 page files from **14-20 min to under 2 min**. Built "
+              "ingestion for **7 company-wide** hybrid-search RAG chatbots on Azure AI Search "
+              "(300-400 documents daily), prototyped SharePoint permission-aware retrieval, and "
+              "shipped a governance notebook that auto-fixed **13,476 naming violations** across "
+              "66,843 objects.",
+         stack=["Azure AI", "Document Intelligence", "Logic Apps", "Databricks Genie", "Python", "SQL"]),
     dict(slug="nomura-swe", company="Nomura", role="Software Engineer",
          period="Jul 2024 — Jul 2025", live=False,
          body="Owned an Angular to React migration of a 40+ page portal with **84% faster** loads "
-              "for 200+ daily users. Built an auto-onboarding service cutting application setup "
-              "from **3 weeks to 5 min**. Modeled 100+ applications as a Neo4j graph and reduced "
-              "API latency by **20%**."),
+              "for 200+ daily users across global desks. Built an auto-onboarding service on Java "
+              "Spring Boot microservices cutting application setup from **3 weeks to 5 min**, "
+              "saving **100+ engineering hours** per team. Modeled 100+ applications as a Neo4j "
+              "graph and reduced API latency by **20%**, then launched an AI assistant and "
+              "analytics admin console over it.",
+         stack=["Java", "Spring Boot", "React.js", "Node.js", "Python", "Neo4j", "Docker", "Kubernetes"]),
     dict(slug="nomura-intern", company="Nomura", role="SDE Intern",
          period="Jan 2024 — Jun 2024", live=False,
-         body="Implemented Pact Broker contract testing across services and increased coverage "
-              "from **48% to 83%**. Rebuilt the portal with 20+ reusable components adopted by "
-              "teams supporting 1,000+ users."),
+         body="Implemented unit, integration, and Pact Broker contract testing across services and "
+              "increased coverage from **48% to 83%**. Rebuilt the portal with 20+ reusable "
+              "components adopted as the shared design layer by teams supporting 1,000+ users.",
+         stack=["Java", "Pact Broker", "React.js"]),
     dict(slug="tcs", company="TCS", role="SDE Intern",
          period="May 2023 — Jul 2023", live=False,
-         body="Built a medical imaging pipeline over MRI and CT volumes with **98.5% detection "
-              "accuracy** on 2-3 mm lesions. Created a Blender nasal reconstruction across 22 "
-              "regions for an AR/VR simulator that was **70% faster** than the synchronous build."),
+         body="Built a medical imaging segmentation and tumor-localization pipeline over MRI and "
+              "CT volumes with **98.5% detection accuracy** on 2-3 mm lesions. Created a Blender "
+              "nasal reconstruction across 22 regions for an AR/VR simulator, served via FastAPI "
+              "to React, that was **70% faster** than the synchronous build.",
+         stack=["Python", "PyTorch", "OpenCV", "FastAPI", "React.js", "Blender"]),
+]
+
+# Rendered with the experience panel; the live entry is the one in progress.
+EDUCATION = [
+    dict(slug="iu", company="Indiana University Bloomington",
+         role="Master of Science in Computer Science",
+         period="Aug 2025 — May 2027", live=True,
+         body="GPA **3.76 / 4.00**  ·  Bloomington, IN  ·  Expected May 2027"),
+    dict(slug="iiit", company="IIIT Pune",
+         role="Bachelor of Technology in Computer Science",
+         period="Dec 2020 — May 2024", live=False,
+         body="Indian Institute of Information Technology  ·  GPA **8.04 / 10.00**  ·  Pune, India"),
 ]
 
 
 def build_exp(job, index):
     uid = f"e{index}"
     lines = wrap_runs(parse_bold(job["body"]), EMAX)
-    H = 96 + len(lines) * ELH + 16
+    stack = job.get("stack")
+    H = 96 + len(lines) * ELH + 16 + (24 if stack else 0)
     tx = EPAD + EGUT
     label = f'{job["company"]}, {job["role"]}, {job["period"]}. {plain(parse_bold(job["body"]))}'
+    if stack:
+        label += " Stack: " + ", ".join(stack) + "."
 
     s = [
         f'<svg width="{EW}" height="{H}" viewBox="0 0 {EW} {H}" fill="none" '
@@ -389,8 +426,57 @@ def build_exp(job, index):
                  f'fill="{DIM}">{tspans}</text>')
         y += ELH
 
+    if stack:
+        y += 8
+        s.append(f'<text x="{tx}" y="{y}" font-family="{MONO}" font-size="10.5" fill="{MUTED}">'
+                 f'<tspan fill="{MINT}" fill-opacity="0.8" letter-spacing="2">STACK</tspan>'
+                 f'<tspan>   {esc("  ·  ".join(stack))}</tspan></text>')
+
     s.append("</svg>")
     return "\n".join(s)
+
+
+# ------------------------------------------------------------- skill strip
+# The icon row only covers what skillicons.dev ships; this strip carries the
+# rest of the resume's stack plus the specializations.
+SKILL_GROUPS = [
+    ("ALSO IN THE TOOLBOX", VIOLET, VIOLET_TXT,
+     ["Neo4j", "pgvector", "Redis Stack", "RedisVL", "Azure Databricks", "Docker Compose",
+      "OpenTelemetry", "Pact Broker", "Streamlit", "CrewAI", "SQLAlchemy", "Alembic"]),
+    ("SPECIALIZATIONS", MINT, MINT_TXT,
+     ["RAG", "Vector Search", "Semantic Caching", "LLM Evaluation", "HDBSCAN",
+      "Prompt Engineering", "MCP", "Static Analysis", "Observability", "Distributed Systems"]),
+]
+
+
+def build_skills(w=880, pad=26):
+    chip_h, gap, row_gap = 24, 8, 8
+    body, y = [], 34
+    for title, acc, txt, items in SKILL_GROUPS:
+        body.append(f'<text x="{pad}" y="{y}" font-family="{MONO}" font-size="10" '
+                    f'letter-spacing="2.4" fill="{acc}" fill-opacity="0.85">{esc(title)}</text>')
+        y += 14
+        x = pad
+        for label in items:
+            cw = round(len(label) * 6.3) + 20
+            if x + cw > w - pad:
+                x, y = pad, y + chip_h + row_gap
+            body.append(f'<rect x="{x}" y="{y}" width="{cw}" height="{chip_h}" rx="6" '
+                        f'fill="{acc}" fill-opacity="0.09" stroke="{acc}" stroke-opacity="0.30"/>')
+            body.append(f'<text x="{x + cw / 2:.0f}" y="{y + 16}" text-anchor="middle" '
+                        f'font-family="{MONO}" font-size="10.5" fill="{txt}">{esc(label)}</text>')
+            x += cw + gap
+        y += chip_h + 34
+    h = y - 14
+    label = "; ".join(f'{t.title()}: {", ".join(i)}' for t, _, _, i in SKILL_GROUPS)
+    return "\n".join([
+        f'<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" '
+        f'xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{esc(label)}">',
+        panel_defs("sk", w, h, 14),
+        panel_body("sk", w, h, 14),
+        *body,
+        "</svg>",
+    ])
 
 
 # ----------------------------------------------------------- section header
@@ -399,6 +485,7 @@ HDR_W, HDR_H = 880, 84
 SECTIONS = [
     ("hdr-whoami", "whoami"),
     ("hdr-experience", "Where I've shipped"),
+    ("hdr-education", "Where I've studied"),
     ("hdr-stack", "Tools I reach for"),
     ("hdr-projects", "Things I've built"),
     ("hdr-snake", "A snake eating my contributions"),
@@ -588,6 +675,7 @@ HALF, FULL = 211, 420
 BTN_H = 46
 
 BUTTONS = [
+    ("btn-selfheal-repo", FULL, "VIEW SOURCE ON GITHUB", "→", "repo"),
     ("btn-relay-demo",   HALF, "LIVE DEMO",  "↗", "demo"),
     ("btn-relay-repo",   HALF, "SOURCE",     "→", "repo"),
     ("btn-argus-demo",   HALF, "LIVE DEMO",  "↗", "demo"),
@@ -792,6 +880,13 @@ def main():
     print("experience panels")
     for i, job in enumerate(EXPERIENCE, start=1):
         write(f"assets/exp-{job['slug']}.svg", build_exp(job, i))
+
+    print("education panels")
+    for i, school in enumerate(EDUCATION, start=len(EXPERIENCE) + 1):
+        write(f"assets/edu-{school['slug']}.svg", build_exp(school, i))
+
+    print("skill strip")
+    write("assets/skills.svg", build_skills())
 
     print("project cards")
     by_slug = {c["slug"]: c for c in CARDS}
