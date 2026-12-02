@@ -19,13 +19,15 @@ jobs:
       # Snake and dot ramps match the portfolio palette at nishcodes.com:
       # dark  — violet #7850ff ramp climbing to mint #00ffc8 on #09090b
       # light — teal ramp on #f5f5f0 with the light-theme violet #5a30cc snake
+      # The first dot colour is for empty days. It sits one step off the
+      # painted background so the full contribution grid stays visible.
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=%235a30cc&color_dots=%23f5f5f0,%23cdebe1,%237fd9bf,%232bb894,%2300997a
-            dist/github-snake-dark.svg?color_snake=%2300ffc8&color_dots=%2309090b,%231f1147,%233b2585,%235b39d6,%237850ff
+            dist/github-snake.svg?color_snake=%235a30cc&color_dots=%23e3e3da,%23cdebe1,%237fd9bf,%232bb894,%2300997a
+            dist/github-snake-dark.svg?color_snake=%2300ffc8&color_dots=%231a1a24,%232a1760,%233b2585,%235b39d6,%237850ff
 
       # snk leaves the canvas transparent, so the gaps between contribution
       # cells take the page colour. On a light-mode README that turns the dark
