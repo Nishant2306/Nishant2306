@@ -1,0 +1,67 @@
+<svg width="880" height="380" viewBox="0 0 880 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nomura Holdings  ·  Ncd2.0 Ci/Cd Pipeline Automation. Turned a 5-10 day manual process into a 10-second automation. The Challenge: Asked to help an Executive Director&#x27;s team onboard all of their products onto Nomura&#x27;s NCD2.0 CI/CD pipeline, a platform most teams didn&#x27;t know existed. Every project needed manual Java/Python changes and a custom YAML config, so a full portfolio meant 5-10 days of repetitive work. My Solution: Partnered with the pipeline team, learned the system inside out, and built the automation from scratch: onboard one project through a 5-7 field form, or bulk-onboard a whole portfolio from a CSV. Each project now takes ~10 seconds. Self-initiated, fully owned, and met with overwhelmingly positive feedback. 5-10 days to ~10 seconds (per project). Manual YAML to Smart form (5-7 fields). One-by-one to CSV bulk (mass onboard). Assigned task to Self-initiated (100% ownership).">
+<defs>
+  <linearGradient id="achbg" x1="0" y1="0" x2="0" y2="380" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#0c0c12"/><stop offset="1" stop-color="#09090b"/>
+  </linearGradient>
+  <linearGradient id="achedge" x1="0" y1="0" x2="880" y2="380" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#00ffc8" stop-opacity="0.55"/>
+    <stop offset="0.5" stop-color="#7850ff" stop-opacity="0.40"/>
+    <stop offset="1" stop-color="#00d4ff" stop-opacity="0.30"/>
+  </linearGradient>
+  <linearGradient id="achbar" x1="0" y1="0" x2="46" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#00ffc8"/><stop offset="1" stop-color="#7850ff"/>
+  </linearGradient>
+  <pattern id="achgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+    <path d="M22 0H0V22" fill="none" stroke="#00ffc8" stroke-opacity="0.045" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="achgm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+    gradientTransform="translate(850 10) rotate(122) scale(361 220)">
+    <stop offset="0" stop-color="#00ffc8" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#00ffc8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="achgv" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+    gradientTransform="translate(20 370) rotate(-62) scale(342 240)">
+    <stop offset="0" stop-color="#7850ff" stop-opacity="0.20"/>
+    <stop offset="1" stop-color="#7850ff" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="achclip"><rect x="1" y="1" width="878" height="378" rx="16"/></clipPath>
+</defs>
+<rect x="1" y="1" width="878" height="378" rx="16" fill="url(#achbg)"/><g clip-path="url(#achclip)"><rect x="1" y="1" width="878" height="378" fill="url(#achgrid)"/><rect x="1" y="1" width="878" height="378" fill="url(#achgm)"/><rect x="1" y="1" width="878" height="378" fill="url(#achgv)"/></g><rect x="1" y="1" width="878" height="378" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/><rect x="1" y="1" width="878" height="378" rx="16" fill="none" stroke="url(#achedge)" stroke-width="1.4"/><path d="M13,30 L13,13 L30,13" fill="none" stroke="#00ffc8" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="square"/><path d="M850,13 L867,13 L867,30" fill="none" stroke="#00ffc8" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="square"/><path d="M13,350 L13,367 L30,367" fill="none" stroke="#00ffc8" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="square"/><path d="M850,367 L867,367 L867,350" fill="none" stroke="#00ffc8" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="square"/>
+<rect x="52" y="1" width="776" height="2" fill="url(#achedge)"/>
+<text x="32" y="44" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="3" fill="#00ffc8">NOMURA HOLDINGS  ·  NCD2.0 CI/CD PIPELINE AUTOMATION</text>
+<text x="32" y="84" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5" fill="#ffffff">Turned a 5-10 day manual process into a <tspan fill="#00ffc8">10-second automation.</tspan></text>
+<text x="32" y="128" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2.2" fill="#c7a7ff">THE CHALLENGE</text>
+<text x="32" y="154" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a3a3b2">Asked to help an Executive Director&#x27;s team onboard all of</text>
+<text x="32" y="172" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a3a3b2">their products onto Nomura&#x27;s NCD2.0 CI/CD pipeline, a</text>
+<text x="32" y="190" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a3a3b2">platform most teams didn&#x27;t know existed. Every project</text>
+<text x="32" y="208" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a3a3b2">needed manual Java/Python changes and a custom YAML</text>
+<text x="32" y="226" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a3a3b2">config, so a full portfolio meant<tspan fill="#00ffc8" font-weight="700"> 5-10 days</tspan> of repetitive</text>
+<text x="32" y="244" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a3a3b2">work.</text>
+<text x="460" y="128" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2.2" fill="#c7a7ff">MY SOLUTION</text>
+<text x="460" y="154" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a3a3b2">Partnered with the pipeline team, learned the system</text>
+<text x="460" y="172" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a3a3b2">inside out, and built the automation from scratch: onboard</text>
+<text x="460" y="190" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a3a3b2">one project through a<tspan fill="#00ffc8" font-weight="700"> 5-7 field form</tspan>, or bulk-onboard a</text>
+<text x="460" y="208" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a3a3b2">whole portfolio from a CSV. Each project now takes<tspan fill="#00ffc8" font-weight="700"> ~10</tspan></text>
+<text x="460" y="226" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a3a3b2"><tspan fill="#00ffc8" font-weight="700">seconds</tspan>. Self-initiated, fully owned, and met with</text>
+<text x="460" y="244" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a3a3b2">overwhelmingly positive feedback.</text>
+<rect x="32" y="274" width="195" height="78" rx="10" fill="#000000" fill-opacity="0.35" stroke="#ffffff" stroke-opacity="0.08"/>
+<text x="130" y="296" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#6c6c7d">5-10 days</text>
+<line x1="102" y1="292.5" x2="156" y2="292.5" stroke="#6c6c7d" stroke-width="1"/>
+<text x="130" y="320" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#00ffc8">~10 seconds</text>
+<text x="130" y="338" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.2" fill="#6c6c7d">PER PROJECT</text>
+<rect x="239" y="274" width="195" height="78" rx="10" fill="#000000" fill-opacity="0.35" stroke="#ffffff" stroke-opacity="0.08"/>
+<text x="336" y="296" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#6c6c7d">Manual YAML</text>
+<line x1="304" y1="292.5" x2="370" y2="292.5" stroke="#6c6c7d" stroke-width="1"/>
+<text x="336" y="320" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#00ffc8">Smart form</text>
+<text x="336" y="338" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.2" fill="#6c6c7d">5-7 FIELDS</text>
+<rect x="446" y="274" width="195" height="78" rx="10" fill="#000000" fill-opacity="0.35" stroke="#ffffff" stroke-opacity="0.08"/>
+<text x="544" y="296" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#6c6c7d">One-by-one</text>
+<line x1="514" y1="292.5" x2="574" y2="292.5" stroke="#6c6c7d" stroke-width="1"/>
+<text x="544" y="320" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#00ffc8">CSV bulk</text>
+<text x="544" y="338" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.2" fill="#6c6c7d">MASS ONBOARD</text>
+<rect x="653" y="274" width="195" height="78" rx="10" fill="#000000" fill-opacity="0.35" stroke="#ffffff" stroke-opacity="0.08"/>
+<text x="750" y="296" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#6c6c7d">Assigned task</text>
+<line x1="712" y1="292.5" x2="790" y2="292.5" stroke="#6c6c7d" stroke-width="1"/>
+<text x="750" y="320" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#00ffc8">Self-initiated</text>
+<text x="750" y="338" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.2" fill="#6c6c7d">100% OWNERSHIP</text>
+</svg>

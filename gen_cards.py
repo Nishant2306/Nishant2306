@@ -183,11 +183,19 @@ CARDS = [
              "Deterministic rules (**zero wrong fixes**) plus a Gemini step gated by typecheck, tests & build repaired **79% of 108** synthetic apps verified by hidden oracle tests.",
              "Detected **50/50** planted breaking changes and **965/965** affected call sites.",
          ], footer="view repo →"),
+    dict(slug="talos", emoji="\U0001f916", name="Talos", date="Aug 2026",
+         tagline="Agentic UI Automation",
+         chips=["TypeScript", "Node.js", "Playwright", "Claude API"],
+         bullets=[
+             "AI agent that learns a task in no-API legacy banking software **once (8 steps)**, then replays it as a versioned, hashed recipe with **0 model calls in 1.8 s** — fast, repeatable, auditable production runs.",
+             "Bank-safe by design: irreversible actions always blocked, PII pseudonymized, and unexpected screens handed to a human on the same live session.",
+             "Replays survive UI changes via accessibility-tree locators, verified by **546 tests**.",
+         ], footer="view repo →"),
     dict(slug="relay", emoji="⚡", name="Relay", date="Jul 2026",
          tagline="LLM Cost Gateway",
          chips=["Python", "FastAPI", "Redis Stack", "PostgreSQL", "Prometheus", "Grafana", "Docker"],
          bullets=[
-             "OpenAI-compatible gateway with local-embedding semantic caching (**95% hit rate**, 2.5% false hits on held-out traps) and complexity-based routing — **91%** less simulated API spend over 67k requests.",
+             "OpenAI-compatible gateway with local-embedding semantic caching (**95% hit rate**, 2.5% false hits on an 80-pair holdout) and complexity-based routing — **91%** less simulated API spend over 67k requests.",
              "Lua token buckets, per-team budgets & circuit-breaker failover held **zero dropped requests** through outage drills — **12.8k requests** served through a 3-min provider outage with zero client-visible errors at **3.6 ms** p50 overhead.",
          ], footer="live demo + repo →"),
     dict(slug="argus", emoji="\U0001f52d", name="Argus", date="May 2026",
@@ -195,7 +203,7 @@ CARDS = [
          chips=["Python", "FastAPI", "Claude API", "PostgreSQL", "pgvector", "Streamlit", "Docker", "GitHub Actions", "HDBSCAN"],
          bullets=[
              "End-to-end tracing across **1.6k+** multi-step LLM pipeline runs; auto-mines prod traces into eval sets via HDBSCAN + LLM labeling — **143 cases at 92% precision**.",
-             "80-case adversarial benchmark, six-flag safety judge & paired McNemar CI gate flagged **every injected regression** pre-merge; root-cause analyzer at **81%** accuracy.",
+             "80-case adversarial benchmark, six-flag safety judge & paired McNemar CI gate flagged **every injected regression** pre-merge; root-cause analyzer at **81%** step-identification accuracy.",
              "Validated a prompt rewrite that lifted the gated pass rate from **28.7% to 46.3%** (p = 0.008).",
          ], footer="live demo + repo →"),
     dict(slug="cue", emoji="\U0001f9e0", name="Cue", date="Feb 2026",
@@ -214,9 +222,9 @@ CARDS = [
          ], footer="view repo →"),
     dict(slug="disha", emoji="\U0001f393", name="DISHA", date="Aug 2024",
          tagline="Student-Mentor Platform",
-         chips=["Dart", "Flutter", "AWS SageMaker"],
+         chips=["Dart", "Flutter", "AWS SageMaker", "Android Studio"],
          bullets=[
-             "Connected **2,000+ students** with **500+ verified professionals** via ML matching on SageMaker.",
+             "Android & web platform connecting **2,000+ students** with **500+ verified professionals** via ML matching on SageMaker.",
              "**5,000+ questions** answered with multimedia responses from experts across domains.",
          ], footer="view repo →"),
     dict(slug="aid", emoji="\U0001f91f", name="AID", date="Jan 2023",
@@ -229,7 +237,7 @@ CARDS = [
 ]
 
 # Cards sharing a row get a matched height.
-ROWS = [("selfheal", "relay"), ("argus", "cue"), ("divdash", "disha"), ("aid",)]
+ROWS = [("selfheal", "talos"), ("relay", "argus"), ("cue", "divdash"), ("disha", "aid")]
 
 
 def layout_chips(chips):
@@ -327,38 +335,43 @@ EXPERIENCE = [
     dict(slug="orix", company="ORIX", role="Forward Deployed AI Engineer Intern",
          period="May 2026 — Aug 2026", live=False,
          body="Partnered with operations, lending, and portfolio teams to take AI products from "
-              "requirements to delivery. Built an Azure document platform feeding an "
-              "**85,000+ document** knowledge base, a grounded RAG agent, and Databricks Genie "
+              "requirements to delivery. Built an event-driven Azure document platform (Logic Apps, "
+              "Functions, MarkItDown, semantic chunking) feeding an "
+              "**85,000+ document** knowledge base, a grounded RAG agent with hybrid retrieval and "
+              "reranking, and Databricks Genie "
               "analytics over 1M+ rows that reduced query authoring from **10 min to under 20 sec**, "
-              "while hardening refresh, indexing, access, and deployment workflows. Logic Apps and "
+              "while hardening refresh, indexing, access, and deployment workflows, including Power "
+              "BI-ready views and Azure Data Factory pipelines. Logic Apps and "
               "Document Intelligence agents saved **300+ analyst hours** on 1,850+ loan notices and "
               "cut T12 reconciliation of 30-50 page files from **14-20 min to under 2 min**. Built "
               "ingestion for **7 company-wide** hybrid-search RAG chatbots on Azure AI Search "
               "(300-400 documents daily), prototyped SharePoint permission-aware retrieval, and "
               "shipped a governance notebook that auto-fixed **13,476 naming violations** across "
               "66,843 objects.",
-         stack=["Azure AI", "Document Intelligence", "Logic Apps", "Databricks Genie", "Python", "SQL"]),
+         stack=["Azure AI Search", "Document Intelligence", "Logic Apps", "Azure Functions",
+                "Azure Databricks", "Databricks Genie", "Python", "SQL"]),
     dict(slug="nomura-swe", company="Nomura", role="Software Engineer",
          period="Jul 2024 — Jul 2025", live=False,
          body="Owned an Angular to React migration of a 40+ page portal with **84% faster** loads "
               "for 200+ daily users across global desks. Built an auto-onboarding service on Java "
               "Spring Boot microservices cutting application setup from **3 weeks to 5 min**, "
               "saving **100+ engineering hours** per team. Modeled 100+ applications as a Neo4j "
-              "graph and reduced API latency by **20%**, then launched an AI assistant and "
-              "analytics admin console over it.",
+              "graph and reduced API latency by **20%**, then launched an AI assistant over it "
+              "alongside a rebuilt admin console with usage analytics and monitoring.",
          stack=["Java", "Spring Boot", "React.js", "Node.js", "Python", "Neo4j", "Docker", "Kubernetes"]),
     dict(slug="nomura-intern", company="Nomura", role="SDE Intern",
          period="Jan 2024 — Jun 2024", live=False,
          body="Implemented unit, integration, and Pact Broker contract testing across services and "
               "increased coverage from **48% to 83%**. Rebuilt the portal with 20+ reusable "
               "components adopted as the shared design layer by teams supporting 1,000+ users.",
-         stack=["Java", "Pact Broker", "React.js"]),
+         stack=["Java", "Pact Broker", "CI/CD", "React.js"]),
     dict(slug="tcs", company="TCS", role="SDE Intern",
          period="May 2023 — Jul 2023", live=False,
-         body="Built a medical imaging segmentation and tumor-localization pipeline over MRI and "
-              "CT volumes with **98.5% detection accuracy** on 2-3 mm lesions. Created a Blender "
+         body="Built a medical imaging pipeline over MRI and CT volumes spanning enhancement, "
+              "segmentation, tumor localization, and stage classification, with **98.5% detection accuracy** on 2-3 mm lesions. Created a Blender "
               "nasal reconstruction across 22 regions for an AR/VR simulator, served via FastAPI "
-              "to React, that was **70% faster** than the synchronous build.",
+              "to React in under 15 seconds, scoring drug deposition **70% faster** than the "
+              "synchronous build.",
          stack=["Python", "PyTorch", "OpenCV", "FastAPI", "React.js", "Blender"]),
 ]
 
@@ -436,16 +449,99 @@ def build_exp(job, index):
     return "\n".join(s)
 
 
+# -------------------------------------------------------------- achievement
+ACHIEVEMENT = dict(
+    eyebrow="NOMURA HOLDINGS  ·  NCD2.0 CI/CD PIPELINE AUTOMATION",
+    title=("Turned a 5-10 day manual process into a ", "10-second automation."),
+    columns=[
+        ("THE CHALLENGE",
+         "Asked to help an Executive Director's team onboard all of their products onto "
+         "Nomura's NCD2.0 CI/CD pipeline, a platform most teams didn't know existed. Every "
+         "project needed manual Java/Python changes and a custom YAML config, so a full "
+         "portfolio meant **5-10 days** of repetitive work."),
+        ("MY SOLUTION",
+         "Partnered with the pipeline team, learned the system inside out, and built the "
+         "automation from scratch: onboard one project through a **5-7 field form**, or "
+         "bulk-onboard a whole portfolio from a CSV. Each project now takes **~10 seconds**. "
+         "Self-initiated, fully owned, and met with overwhelmingly positive feedback."),
+    ],
+    tiles=[
+        ("5-10 days", "~10 seconds", "PER PROJECT"),
+        ("Manual YAML", "Smart form", "5-7 FIELDS"),
+        ("One-by-one", "CSV bulk", "MASS ONBOARD"),
+        ("Assigned task", "Self-initiated", "100% OWNERSHIP"),
+    ],
+)
+
+
+def build_achievement(a=ACHIEVEMENT, w=880, pad=32):
+    col_gap, tile_gap, tile_h = 40, 12, 78
+    col_w = (w - 2 * pad - col_gap) / 2
+    col_chars = int(col_w / 6.6)
+    wrapped = [wrap_runs(parse_bold(body), col_chars) for _, body in a["columns"]]
+    y_cols = 128
+    y_tiles = y_cols + 22 + max(len(l) for l in wrapped) * 18 + 16
+    h = y_tiles + tile_h + 28
+    label = (a["eyebrow"].title() + ". " + "".join(a["title"]) + " "
+             + " ".join(f"{t.title()}: {plain(parse_bold(b))}" for t, b in a["columns"]) + " "
+             + " ".join(f"{b} to {f} ({l.lower()})." for b, f, l in a["tiles"]))
+    s = [
+        f'<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" '
+        f'xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{esc(label)}">',
+        panel_defs("ach", w, h, 16),
+        panel_body("ach", w, h, 16),
+        f'<rect x="{pad + 20}" y="1" width="{w - 2 * pad - 40}" height="2" fill="url(#achedge)"/>',
+        f'<text x="{pad}" y="44" font-family="{MONO}" font-size="10.5" letter-spacing="3" '
+        f'fill="{MINT}">{esc(a["eyebrow"])}</text>',
+        f'<text x="{pad}" y="84" font-family="{SANS}" font-size="25" font-weight="800" '
+        f'letter-spacing="-0.5" fill="{WHITE}">{esc(a["title"][0])}'
+        f'<tspan fill="{MINT}">{esc(a["title"][1])}</tspan></text>',
+    ]
+    for i, ((head, _), lines) in enumerate(zip(a["columns"], wrapped)):
+        x = pad + i * (col_w + col_gap)
+        s.append(f'<text x="{x:.0f}" y="{y_cols}" font-family="{MONO}" font-size="11" '
+                 f'letter-spacing="2.2" fill="{VIOLET_TXT}">{esc(head)}</text>')
+        y = y_cols + 26
+        for line in lines:
+            tspans = "".join(
+                f'<tspan fill="{MINT}" font-weight="700">{esc(t)}</tspan>' if b else esc(t)
+                for t, b in spaced(line))
+            s.append(f'<text x="{x:.0f}" y="{y}" font-family="{MONO}" font-size="11" '
+                     f'fill="{DIM}">{tspans}</text>')
+            y += 18
+    n = len(a["tiles"])
+    tw = (w - 2 * pad - (n - 1) * tile_gap) / n
+    for i, (before, after, lab) in enumerate(a["tiles"]):
+        x = pad + i * (tw + tile_gap)
+        cx = x + tw / 2
+        bw = len(before) * 6.0
+        s.append(f'<rect x="{x:.0f}" y="{y_tiles}" width="{tw:.0f}" height="{tile_h}" rx="10" '
+                 f'fill="#000000" fill-opacity="0.35" stroke="#ffffff" stroke-opacity="0.08"/>')
+        s.append(f'<text x="{cx:.0f}" y="{y_tiles + 22}" text-anchor="middle" font-family="{MONO}" '
+                 f'font-size="10" fill="{MUTED}">{esc(before)}</text>')
+        s.append(f'<line x1="{cx - bw / 2:.0f}" y1="{y_tiles + 18.5}" x2="{cx + bw / 2:.0f}" '
+                 f'y2="{y_tiles + 18.5}" stroke="{MUTED}" stroke-width="1"/>')
+        s.append(f'<text x="{cx:.0f}" y="{y_tiles + 46}" text-anchor="middle" font-family="{SANS}" '
+                 f'font-size="17" font-weight="700" fill="{MINT}">{esc(after)}</text>')
+        s.append(f'<text x="{cx:.0f}" y="{y_tiles + 64}" text-anchor="middle" font-family="{MONO}" '
+                 f'font-size="9.5" letter-spacing="1.2" fill="{MUTED}">{esc(lab)}</text>')
+    s.append("</svg>")
+    return "\n".join(s)
+
+
 # ------------------------------------------------------------- skill strip
 # The icon row only covers what skillicons.dev ships; this strip carries the
 # rest of the resume's stack plus the specializations.
 SKILL_GROUPS = [
     ("ALSO IN THE TOOLBOX", VIOLET, VIOLET_TXT,
      ["Neo4j", "pgvector", "Redis Stack", "RedisVL", "Azure Databricks", "Docker Compose",
-      "OpenTelemetry", "Pact Broker", "Streamlit", "CrewAI", "SQLAlchemy", "Alembic"]),
+      "OpenTelemetry", "Pact Broker", "Streamlit", "CrewAI", "SQLAlchemy", "Alembic",
+      "Azure AI Search", "Document Intelligence", "Logic Apps", "Azure Functions",
+      "Databricks Genie", "Azure Data Factory", "Power BI", "Playwright", "REST APIs"]),
     ("SPECIALIZATIONS", MINT, MINT_TXT,
      ["RAG", "Vector Search", "Semantic Caching", "LLM Evaluation", "HDBSCAN",
-      "Prompt Engineering", "MCP", "Static Analysis", "Observability", "Distributed Systems"]),
+      "Prompt Engineering", "MCP", "Static Analysis", "Observability", "Distributed Systems",
+      "Machine Learning", "A/B Testing", "AR / VR", "Agile / Scrum"]),
 ]
 
 
@@ -485,6 +581,7 @@ HDR_W, HDR_H = 880, 84
 SECTIONS = [
     ("hdr-whoami", "whoami"),
     ("hdr-experience", "Where I've shipped"),
+    ("hdr-achievement", "The one I'm most proud of"),
     ("hdr-education", "Where I've studied"),
     ("hdr-stack", "Tools I reach for"),
     ("hdr-projects", "Things I've built"),
@@ -676,6 +773,7 @@ BTN_H = 46
 
 BUTTONS = [
     ("btn-selfheal-repo", FULL, "VIEW SOURCE ON GITHUB", "→", "repo"),
+    ("btn-talos-repo",   FULL, "VIEW SOURCE ON GITHUB", "→", "repo"),
     ("btn-relay-demo",   HALF, "LIVE DEMO",  "↗", "demo"),
     ("btn-relay-repo",   HALF, "SOURCE",     "→", "repo"),
     ("btn-argus-demo",   HALF, "LIVE DEMO",  "↗", "demo"),
@@ -880,6 +978,9 @@ def main():
     print("experience panels")
     for i, job in enumerate(EXPERIENCE, start=1):
         write(f"assets/exp-{job['slug']}.svg", build_exp(job, i))
+
+    print("achievement panel")
+    write("assets/achievement.svg", build_achievement())
 
     print("education panels")
     for i, school in enumerate(EDUCATION, start=len(EXPERIENCE) + 1):

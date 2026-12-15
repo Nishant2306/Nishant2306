@@ -17,6 +17,7 @@ class Nishant:
             "evaluation platforms",
             "RAG and analytics agents",
             "SDK auto-repair tools",
+            "agentic UI automation",
         ]
         self.daily = ["Python", "Java", "C++", "TypeScript"]
         self.based_in = "Bloomington, Indiana"
@@ -24,6 +25,7 @@ class Nishant:
     def currently(self):
         return [
             "building SelfHealAPI, which auto-repairs code broken by SDK upgrades",
+            "hardening Talos, an agent that automates no-API banking software",
             "shipping Relay, a cost-optimizing LLM gateway",
             "growing Argus, an LLM evaluation and observability platform",
             "open to SWE, AI, and forward deployed engineering opportunities",
